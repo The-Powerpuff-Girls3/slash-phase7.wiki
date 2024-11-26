@@ -58,5 +58,5 @@ At its core, **Slash** isn't just about finding deals; it's about **empowering u
 
 
 # Video
-
+check our video on [Youtube](https://www.youtube.com/playlist?list=PLiz2sL3f73DiGDU6hztb0sxBvc7_Ic-MF)
 
